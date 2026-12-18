@@ -1,0 +1,11 @@
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+
+# Enlace anterior al archivo de la herramienta
+[[redirects]]
+  from = "/MA_07_mi_estrategia_de_red.html"
+  to = "/"
+  status = 301
