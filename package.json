@@ -1,0 +1,11 @@
+{
+  "name": "mi-estrategia-de-red",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^7.1.1"
+  }
+}
